@@ -1,0 +1,43 @@
+# ============================================
+# UE5 项目 .gitignore
+# ============================================
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Compiled Binaries
+TPS_Demo/Binaries/
+TPS_Demo/Intermediate/
+TPS_Demo/Build/
+
+# 编译与缓存
+TPS_Demo/DerivedDataCache/
+TPS_Demo/Saved/
+TPS_Demo/Script/
+
+# 本地配置（不同机器可能不同）
+TPS_Demo/.vs/
+TPS_Demo/.idea/
+
+# 自动生成的项目文件
+TPS_Demo/*.sln
+TPS_Demo/*.xcworkspace
+TPS_Demo/*.xcodeproj
+
+# 打包输出
+TPS_Demo/Packages/
+
+# 操作系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# CodeBuddy 项目数据
+.codebuddy/
